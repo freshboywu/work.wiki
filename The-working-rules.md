@@ -1,4 +1,4 @@
-The working rules of the editorial department of the sailing Literature Society (Draft)
+The working rules of 
 
 Chapter 1 working system
 
